@@ -1,0 +1,92 @@
+[
+  {
+    "file_name": "1655725194_sampleform16.pdf",
+    "predicted_category": "Tax Document",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "3 Months Bank Statement.pdf",
+    "predicted_category": "Bank Statement",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "AccountStatement.pdf",
+    "predicted_category": "Bank Statement",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "Bank Statement Example Final.pdf",
+    "predicted_category": "Bank Statement",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "Bank Statement Online.pdf",
+    "predicted_category": "Bank Statement",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "Bank _statementebrcpt_file_5e37ba9973e09.pdf",
+    "predicted_category": "Bank Statement",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "Dummy Bank Statement.pdf",
+    "predicted_category": "Bank Statement",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "form-no-16.pdf",
+    "predicted_category": "Tax Document",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "grid1.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "grid2.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "grid3.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "grid4.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "grid5.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "list1.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "list2.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "list3.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "payslip-1773228594.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  },
+  {
+    "file_name": "payslip-1773228679.pdf",
+    "predicted_category": "Payslip",
+    "confidence_score": 0.99
+  }
+]
